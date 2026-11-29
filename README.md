@@ -85,13 +85,13 @@ A key can be read-only or scoped to what the agent needs.
 
 ## Tools
 
-44 tools. `posts_create`, `posts_import_csv`, `posts_publish`, `posts_retry`, `accounts_connect`,
+47 tools; the three approval tools (Posts) are listed only where approval mode is on. `posts_create`, `posts_import_csv`, `posts_publish`, `posts_retry`, `posts_approve`, `accounts_connect`,
 `platform_sets_create`, `webhooks_create` and `feedback_submit` take an idempotency key, so a retried
 call never acts twice.
 
 | Group | Tools |
 | --- | --- |
-| Posts | `posts_create`, `posts_validate`, `posts_publish`, `posts_update`, `posts_get`, `posts_list`, `posts_retry`, `posts_delete`, `posts_unpublish`, `posts_edit_published`, `posts_import_csv` |
+| Posts | `posts_create`, `posts_validate`, `posts_publish`, `posts_update`, `posts_get`, `posts_list`, `posts_retry`, `posts_delete`, `posts_unpublish`, `posts_edit_published`, `posts_import_csv`, `posts_submit`, `posts_approve`, `posts_reject` |
 | Media | `media_upload_create`, `media_upload_status` |
 | Accounts | `accounts_list`, `accounts_get`, `accounts_connect`, `accounts_connect_status`, `accounts_disconnect`, `accounts_list_boards`, `accounts_set_board`, `accounts_set_analytics` |
 | Platforms and sets | `platforms_list`, `platform_sets_list`, `platform_sets_get`, `platform_sets_create`, `platform_sets_update`, `platform_sets_delete` |
