@@ -85,7 +85,7 @@ A key can be read-only or scoped to what the agent needs.
 
 ## Tools
 
-43 tools. `posts_create`, `posts_import_csv`, `posts_publish`, `posts_retry`, `accounts_connect`,
+44 tools. `posts_create`, `posts_import_csv`, `posts_publish`, `posts_retry`, `accounts_connect`,
 `platform_sets_create`, `webhooks_create` and `feedback_submit` take an idempotency key, so a retried
 call never acts twice.
 
@@ -98,6 +98,7 @@ call never acts twice.
 | Queue | `queue_get`, `queue_slots`, `queue_update` |
 | Analytics | `analytics_overview`, `analytics_posts`, `analytics_followers` |
 | Webhooks | `webhooks_list`, `webhooks_get`, `webhooks_create`, `webhooks_update`, `webhooks_delete`, `webhooks_test`, `webhooks_deliveries_list`, `webhooks_redeliver` |
+| Workspace | `workspace_get` |
 | Help | `docs_search`, `feedback_submit` |
 
 Try: "List my Ampost platforms", "Post this to all my accounts tomorrow at 9:00", "How did my posts
