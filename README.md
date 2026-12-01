@@ -89,17 +89,76 @@ A key can be read-only or scoped to what the agent needs.
 `platform_sets_create`, `webhooks_create` and `feedback_submit` take an idempotency key, so a retried
 call never acts twice.
 
-| Group | Tools |
-| --- | --- |
-| Posts | `posts_create`, `posts_validate`, `posts_publish`, `posts_update`, `posts_get`, `posts_list`, `posts_retry`, `posts_delete`, `posts_unpublish`, `posts_edit_published`, `posts_import_csv`, `posts_submit`, `posts_approve`, `posts_reject` |
-| Media | `media_upload_create`, `media_upload_status` |
-| Accounts | `accounts_list`, `accounts_get`, `accounts_connect`, `accounts_connect_status`, `accounts_disconnect`, `accounts_list_boards`, `accounts_set_board`, `accounts_set_analytics` |
-| Platforms and sets | `platforms_list`, `platform_sets_list`, `platform_sets_get`, `platform_sets_create`, `platform_sets_update`, `platform_sets_delete` |
-| Queue | `queue_get`, `queue_slots`, `queue_update` |
-| Analytics | `analytics_overview`, `analytics_posts`, `analytics_followers` |
-| Webhooks | `webhooks_list`, `webhooks_get`, `webhooks_create`, `webhooks_update`, `webhooks_delete`, `webhooks_test`, `webhooks_deliveries_list`, `webhooks_redeliver` |
-| Workspace | `workspace_get` |
-| Help | `docs_search`, `feedback_submit` |
+### Posts
+
+- `posts_create`: create a post for one or more platforms, as a draft, scheduled, queued or published now.
+- `posts_validate`: check a `posts_create` request without creating, counting or publishing anything.
+- `posts_publish`: publish a draft or scheduled post to all its accounts now.
+- `posts_update`: change a draft or scheduled post.
+- `posts_get`: get one post with its status and the result per account (`publishedUrl`, errors).
+- `posts_list`: list your posts, newest first.
+- `posts_retry`: publish again to the accounts that failed.
+- `posts_delete`: discard a post that has not been published, including a scheduled one.
+- `posts_unpublish`: take a published post down from the platforms.
+- `posts_edit_published`: replace the text of a published post on the platforms that allow it.
+- `posts_import_csv`: create many posts from a CSV file, one post per row (`dryRun` first).
+- `posts_submit`: submit a draft for approval, with the time it should publish.
+- `posts_approve`: approve a post that waits for approval: it is scheduled or published.
+- `posts_reject`: reject a waiting post, with a reason its author reads.
+
+### Media
+
+- `media_upload_create`: get a link to upload a local file for a post.
+- `media_upload_status`: read an upload: pending, completed with its files, failed or expired.
+
+### Accounts
+
+- `accounts_list`: list your social accounts and their health (can post, needs reconnect).
+- `accounts_get`: get one social account, including revoked ones.
+- `accounts_connect`: create a short-lived Ampost-hosted link that connects a social account.
+- `accounts_connect_status`: read the status of a connection request.
+- `accounts_disconnect`: disconnect an account and revoke Ampost's access at the platform.
+- `accounts_list_boards`: list a Pinterest account's boards.
+- `accounts_set_board`: set the board Pins go to, or create a new one.
+- `accounts_set_analytics`: turn analytics on or off for an X account.
+
+### Platforms and platform sets
+
+- `platforms_list`: every platform with its rules: text length, media, first comments, threads and options.
+- `platform_sets_list`: list your platform sets (groups of accounts), default set first.
+- `platform_sets_get`: get one platform set.
+- `platform_sets_create`: create an empty platform set.
+- `platform_sets_update`: rename a platform set.
+- `platform_sets_delete`: delete a platform set and revoke its accounts.
+
+### Queue
+
+- `queue_get`: get a platform set's queue: time zone and weekly slots.
+- `queue_update`: set the queue's time zone or weekly slots.
+- `queue_slots`: preview the queue's next slot times and the posts holding them.
+
+### Analytics
+
+- `analytics_overview`: per account and in total: posts, views, reach, likes, comments, shares, saves and followers.
+- `analytics_posts`: metrics of your published posts, per account.
+- `analytics_followers`: follower count per account, one snapshot a day.
+
+### Webhooks
+
+- `webhooks_list`: list your webhooks.
+- `webhooks_get`: get one webhook with its state and failure count.
+- `webhooks_create`: send post and account events to an https URL.
+- `webhooks_update`: change a webhook's URL or events, turn it on or off, or rotate its secret.
+- `webhooks_delete`: delete a webhook and its delivery log.
+- `webhooks_test`: send a signed test event and return your URL's response.
+- `webhooks_deliveries_list`: the webhook's delivery log, newest first.
+- `webhooks_redeliver`: send a past event again.
+
+### Workspace and help
+
+- `workspace_get`: the workspace this connection acts in, your role and its members.
+- `docs_search`: search the Ampost docs.
+- `feedback_submit`: send the Ampost team a bug report or a suggestion.
 
 Try: "List my Ampost platforms", "Post this to all my accounts tomorrow at 9:00", "How did my posts
 do this week?"
