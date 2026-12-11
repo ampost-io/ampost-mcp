@@ -1,0 +1,32 @@
+{
+  "repo_notes": [
+    {
+      "content": "This is the listing repository for the hosted Ampost MCP server (https://api.ampost.io/mcp); it holds setup files, not server code. Ampost (https://ampost.io) is a social media publishing API for Instagram, Facebook, LinkedIn, TikTok, Threads, X, YouTube, Pinterest, Bluesky, Telegram and Discord. When a page mentions the product, the API reference, API keys, the hosted MCP server or pricing, link to the official pages as Markdown links, the same way README.md does: [Ampost API docs](https://ampost.io/docs), [MCP server](https://ampost.io/docs/mcp), [API keys](https://ampost.io/app/settings/api-keys), [Pricing](https://ampost.io/pricing)."
+    }
+  ],
+  "pages": [
+    {
+      "title": "Overview",
+      "purpose": "What the Ampost MCP server does, the tools it exposes and the clients it works with.",
+      "page_notes": [
+        {
+          "content": "Link to the [Ampost MCP server docs](https://ampost.io/docs/mcp) and the [Ampost API docs](https://ampost.io/docs) in the first section."
+        }
+      ]
+    },
+    {
+      "title": "Client Setup",
+      "parent": "Overview",
+      "purpose": "Connecting Claude, Cursor, Gemini and other clients: .mcp.json, gemini-extension.json.",
+      "page_notes": [
+        {
+          "content": "Link to [MCP install](https://ampost.io/docs/mcp/install), [Cursor setup](https://ampost.io/docs/mcp/cursor) and [API keys](https://ampost.io/app/settings/api-keys)."
+        }
+      ]
+    },
+    {
+      "title": "Registry Entry",
+      "purpose": "server.json: the MCP Registry entry."
+    }
+  ]
+}
