@@ -6,8 +6,8 @@
 
 The official remote [MCP](https://modelcontextprotocol.io) server for
 [Ampost](https://ampost.io?ref=github), the social media publishing API. Your AI agent can post,
-schedule, queue and analyze posts on Instagram, Facebook, Threads, X, YouTube, Pinterest, Bluesky,
-Telegram and Discord (LinkedIn and TikTok are coming soon) through one connection.
+schedule, queue and analyze posts on Instagram, Facebook, Threads, TikTok, X, YouTube, Pinterest,
+Bluesky, Telegram and Discord (LinkedIn is coming soon) through one connection.
 
 ```text
 https://api.ampost.io/mcp
