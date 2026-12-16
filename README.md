@@ -85,7 +85,7 @@ A key can be read-only or scoped to what the agent needs.
 
 ## Tools
 
-47 tools. The three approval tools (Posts) are listed only where approval mode is on. `posts_create`, `posts_import_csv`, `posts_publish`, `posts_retry`, `posts_approve`, `accounts_connect`,
+48 tools. The three approval tools (Posts) are listed only where approval mode is on. `posts_create`, `posts_import_csv`, `posts_publish`, `posts_retry`, `posts_approve`, `accounts_connect`,
 `platform_sets_create`, `webhooks_create` and `feedback_submit` take an idempotency key, so a retried
 call never acts twice.
 
