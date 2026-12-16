@@ -108,7 +108,8 @@ call never acts twice.
 
 ### Media
 
-- `media_upload_create`: get a link to upload a local file for a post.
+- `media_upload_direct`: upload a file the agent has; it PUTs the file itself, the user does nothing.
+- `media_upload_create`: get a page link where the user uploads files from their device.
 - `media_upload_status`: read an upload: pending, completed with its files, failed or expired.
 
 ### Accounts
