@@ -83,6 +83,21 @@ Authorization: Bearer amp_live_YOUR_KEY
 
 A key can be read-only or scoped to what the agent needs.
 
+## How Ampost MCP compares
+
+What to check in a social media MCP server, and where Ampost stands:
+
+| | Ampost MCP | Why it matters |
+| --- | --- | --- |
+| Hosting and sign-in | Remote at `https://api.ampost.io/mcp`, OAuth sign-in or an API key | A self-hosted server runs on your machine with tokens in a config file; a remote one with OAuth works in Claude and ChatGPT on the web and phone, and you can revoke it |
+| Platform approvals | Meta App Review (Instagram, Facebook, Threads), TikTok Direct Post audit, Google-verified YouTube app | Posting to accounts beyond your own needs each platform's review; with Ampost you post through its reviewed apps instead of getting your own |
+| Networks | 10 live: Instagram, Facebook, TikTok, Threads, X, YouTube, Pinterest, Bluesky, Telegram, Discord (LinkedIn coming soon) | TikTok, LinkedIn and X are where servers' lists differ |
+| Safety | `posts_validate` checks a post against each platform's rules before anything is published; per-account results and errors come back to the agent | Mistakes show up before they reach your audience |
+| Price | Free plan included; scheduling and queues on paid plans | You can try it with a real account before paying |
+
+Side-by-side with 13 named servers: [social media MCP servers compared](https://ampost.io/compare/social-media-mcp-servers?ref=github).
+TikTok in detail (privacy levels, consent, drafts to the inbox): [TikTok MCP](https://ampost.io/solutions/tiktok-mcp?ref=github).
+
 ## Tools
 
 48 tools. The three approval tools (Posts) are listed only where approval mode is on. `posts_create`, `posts_import_csv`, `posts_publish`, `posts_retry`, `posts_approve`, `accounts_connect`,
@@ -176,7 +191,7 @@ assets/                 the screenshots above
 ## Links
 
 - [MCP server docs](https://ampost.io/docs/mcp?ref=github) and [API docs](https://ampost.io/docs?ref=github)
-- SDKs: [Node](https://github.com/ampost-io/ampost-node), [Python](https://github.com/ampost-io/ampost-python), [Ruby](https://github.com/ampost-io/ampost-ruby), [CLI](https://github.com/ampost-io/ampost-cli)
+- SDKs: [Node](https://github.com/ampost-io/ampost-node), [Python](https://github.com/ampost-io/ampost-python), [Ruby](https://github.com/ampost-io/ampost-ruby), [Go](https://github.com/ampost-io/ampost-go), [CLI](https://github.com/ampost-io/ampost-cli)
 - Automation: [n8n node](https://github.com/ampost-io/n8n-nodes-ampost), [Make app](https://github.com/ampost-io/make-ampost)
 - [Privacy](https://ampost.io/privacy?ref=github) and [terms](https://ampost.io/tos?ref=github)
 - Support: support@ampost.io
