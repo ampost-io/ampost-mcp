@@ -35,7 +35,7 @@ and queues need a paid plan ([pricing](https://ampost.io/pricing?ref=github)).
 claude mcp add --transport http --scope user ampost https://api.ampost.io/mcp
 ```
 
-Then run `/mcp`, pick `ampost` and sign in in the browser. Only read access is selected at first: choose Full access, or tick the write scopes, to let the agent post. Want skills too? The
+Then run `/mcp`, pick `ampost` and sign in in the browser. Choose Publish and read to let the agent post, or Read only. Want skills too? The
 [`ampost-skills`](https://github.com/ampost-io/ampost-skills) plugin adds this server and seven
 ready-made skills (post everywhere, blog to posts, schedule a week, and more).
 
