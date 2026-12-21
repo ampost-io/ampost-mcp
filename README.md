@@ -113,7 +113,7 @@ call never acts twice.
 - `posts_get`: get one post with its status and the result per account (`publishedUrl`, errors).
 - `posts_list`: list your posts, newest first.
 - `posts_retry`: publish again to the accounts that failed.
-- `posts_delete`: discard a post that has not been published, including a scheduled one.
+- `posts_discard` (formerly posts_delete): discard a post that has not been published, including a scheduled one.
 - `posts_unpublish`: take a published post down from the platforms.
 - `posts_edit_published`: replace the text of a published post on the platforms that allow it.
 - `posts_import_csv`: create many posts from a CSV file, one post per row (`dryRun` first).
