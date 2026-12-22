@@ -6,8 +6,8 @@
 
 The official remote [MCP](https://modelcontextprotocol.io) server for
 [Ampost](https://ampost.io?ref=github), the social media publishing API. Your AI agent can post,
-schedule, queue and analyze posts on Instagram, Facebook, Threads, TikTok, X, YouTube, Pinterest,
-Bluesky, Telegram and Discord (LinkedIn is coming soon) through one connection.
+schedule, queue and analyze posts on Instagram, Facebook, LinkedIn, Threads, TikTok, X, YouTube, Pinterest,
+Bluesky, Telegram and Discord through one connection.
 
 ```text
 https://api.ampost.io/mcp
@@ -91,7 +91,7 @@ What to check in a social media MCP server, and where Ampost stands:
 | --- | --- | --- |
 | Hosting and sign-in | Remote at `https://api.ampost.io/mcp`, OAuth sign-in or an API key | A self-hosted server runs on your machine with tokens in a config file; a remote one with OAuth works in Claude and ChatGPT on the web and phone, and you can revoke it |
 | Platform approvals | Meta App Review (Instagram, Facebook, Threads), TikTok Direct Post audit, Google-verified YouTube app | Posting to accounts beyond your own needs each platform's review; with Ampost you post through its reviewed apps instead of getting your own |
-| Networks | 10 live: Instagram, Facebook, TikTok, Threads, X, YouTube, Pinterest, Bluesky, Telegram, Discord (LinkedIn coming soon) | TikTok, LinkedIn and X are where servers' lists differ |
+| Networks | 11: Instagram, Facebook, LinkedIn (personal profiles), TikTok, Threads, X, YouTube, Pinterest, Bluesky, Telegram, Discord | TikTok, LinkedIn and X are where servers' lists differ |
 | Safety | `posts_validate` checks a post against each platform's rules before anything is published; per-account results and errors come back to the agent | Mistakes show up before they reach your audience |
 | Price | Free plan included; scheduling and queues on paid plans | You can try it with a real account before paying |
 
